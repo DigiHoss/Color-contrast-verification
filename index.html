@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contrast verification app</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Verify Your Color Choices</h1>
+      <p class="sub_heading">In order to avoid color contrast</p>
+
+      <!-- Modifing color properties -->
+      <div class="colors">
+        <!-- color bg  -->
+        <label for="bg_color">Background Color :</label>
+        <input type="color" name="bg_color" id="bg_color" value="#000000" />
+        <!-- color text  -->
+        <label for="text_color">Text Color :</label>
+        <input type="color" name="text_color" id="text_color" value="#ffffff" />
+      </div>
+
+      <div class="visualization">
+        <h2>Visualization</h2>
+        <div class="bg">
+          <span class="text">Heading text</span>
+          <p class="text">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta,
+            magnam modi esse, molestiae molestias accusamus atque voluptas
+            perferendis quis quidem sit? Reiciendis fugiat distinctio
+            consequuntur expedita incidunt laboriosam iure nulla.
+          </p>
+        </div>
+      </div>
+
+      <div class="text_controller">
+        <h3>Modify text properties</h3>
+        <div>
+          <label for="width">Text size :</label
+          ><input
+            type="range"
+            name="width"
+            id="width"
+            min="10"
+            max="96"
+            value="16"
+            data-sizing="px"
+            /><input
+            type="number"
+            name="width"
+            id="width_value"
+            value="16"
+            min="10"
+            max="96"
+            data-sizing="px"
+          /><span>px</span>
+        </div>
+        <input type="checkbox" name="bold" id="bold"/><label for="bold"
+          >Bold</label
+        >
+        <input type="checkbox" name="italic" id="italic" /><label for="italic"
+          >Italic</label
+        >
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
